@@ -36,11 +36,11 @@ JavaScript Fetch API is used to send requests and receive data in JSON format. T
 
 ## Project Structure
 Converter
-- index.html
-- style.css
-- script.js
-- logo.png
 - README.md
+- index.html
+- logo.png
+- script.js
+- style.css
 
 ## How to Run
 
