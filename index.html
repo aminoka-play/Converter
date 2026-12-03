@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currency Converter</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-actions">
+    <button class="btn-small" id="historyBtn">History</button>
+    <button class="btn-small" id="themeBtn">Dark mode</button>
+  </div>
+
+  <main>
+    <section class="card">
+      <h1> Currency Converter</h1>
+      <p class="subtitle">Enter amount and select currencies</p>
+
+      <label for="from">From:</label>
+      <select id="from"></select>
+
+      <button class="swap" id="swapBtn" title="Swap currencies" aria-label="Swap currencies">⇅</button>
+
+      <label for="to">To:</label>
+      <select id="to"></select>
+
+      <label for="amount">Amount:</label>
+      <input type="number" id="amount" placeholder="Enter amount" min="0" step="any">
+
+      <button class="btn-main" id="convertBtn">Convert</button>
+    </section>
+
+    <section class="result">
+      <p id="converted">Converted:</p>
+      <p id="rate">Rate:</p>
+      <p id="status" class="status">Updated:</p>
+    </section>
+  </main>
+
+  <div class="modal" id="historyModal">
+    <div class="modal-box">
+      <h2>History</h2>
+      <ul id="historyList"></ul>
+      <div class="modal-actions">
+        <button class="btn-small" id="clearBtn">Clear</button>
+        <button class="btn-small" id="closeBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
