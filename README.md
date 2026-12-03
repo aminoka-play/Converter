@@ -35,12 +35,12 @@ API endpoint:
 JavaScript Fetch API is used to send requests and receive data in JSON format. The application then uses this data to calculate the converted amount.
 
 ## Project Structure
-Converter/
-├── index.html
-├── style.css
-├── script.js
-├── logo.png
-└── README.md
+Converter
+- index.html
+- style.css
+- script.js
+- logo.png
+- README.md
 
 ## How to Run
 
