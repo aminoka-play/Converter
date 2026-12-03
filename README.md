@@ -58,7 +58,3 @@ No additional installation is required.
 The project is available here:
 
 https://aminoka-play.github.io/Converter/
-
-## Author
-
-Created as a web development project.
