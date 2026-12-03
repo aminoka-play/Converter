@@ -34,6 +34,10 @@ API endpoint:
 
 JavaScript Fetch API is used to send requests and receive data in JSON format. The application then uses this data to calculate the converted amount.
 
+## Figma Design
+
+[View Figma Design](https://www.figma.com/design/cAhtMOM5adGpIpDXA76qNm/Currency-Converter-design?node-id=2002-110&t=n1vvB2DiJ96CLkri-1)
+
 ## Project Structure
 Converter
 - README.md
