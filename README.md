@@ -9,7 +9,7 @@ Users can select the currencies they want to convert, enter an amount, and get t
 - **Live Website:** https://aminoka-play.github.io/Converter/
 - **GitHub Repository:** https://github.com/aminoka-play/Converter
 - **Figma Design:** https://www.figma.com/design/cAhtMOM5adGpIpDXA76qNm/Currency-Converter-design?node-id=2002-110&t=n1vvB2DiJ96CLkri-1
-- **Presentation:** https://www.canva.com/design/DAHdJvlEoxk/IW53EaTUquyUnfQag9suTA/edit
+- **Presentation:** https://canva.link/pcmk9s3y4z60rj3
 
 ## ✨ Features
 
